@@ -1,0 +1,95 @@
+body {
+    background-color: aquamarine;
+}
+
+.glass-effect {
+    background-color: burlywood;
+    backdrop-filter: blur(13px);
+    -webkit-backdrop-filter: blur(13px);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.53);
+    box-shadow: 0 0 19px 4px rgba(0, 0, 0, 0.37);
+}
+
+.btn-dark {
+    background-color: rgba(37, 37, 37, 0.887);
+    transition: all 0.2s linear;
+}
+
+.btn-dark:hover {
+    transform: translateY(-2px);
+}
+
+.form-control,
+.form-select {
+    background-color: rgb(237, 237, 237);
+    color: rgba(31, 31, 31, 0.872);
+    font-size: 17px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #999;
+    box-shadow: 0 0 0 .25rem rgba(142, 142, 142, 0.25);
+}
+
+.clr {
+    background-color: rgb(175, 175, 175);
+    transition: all 0.2s linear;
+}
+
+.clr:hover {
+    background-color: rgb(218, 218, 218);
+}
+
+.bg-warning {
+    background-color: #ffc10799 !important;
+}
+
+.bg-success {
+    background-color: #198754e6 !important;
+}
+
+.bg-danger {
+    background-color: #dc3545e0 !important;
+}
+
+.btn.bg-danger,
+.btn.bg-warning {
+    transition: all 0.3s linear;
+    color: white;
+    border: 2px solid transparent;
+    font-weight: 600;
+}
+
+.btn.bg-warning {
+    background-color: #f6c121c7;
+}
+
+.btn.bg-danger:hover {
+    background-color: transparent !important;
+    border: 2px solid #dc3545e0;
+    color: #dc3545e0;
+}
+
+.btn.bg-warning:hover {
+    background-color: transparent !important;
+    border: 2px solid #f6c121c7;
+    color: #f6c121c7;
+}
+
+.low-black {
+    color: #212529 !important;
+}
+
+@media (max-width: 992px) {
+    .w-25 {
+        width: 50% !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .w-25 {
+        width: 75% !important;
+    }
+}
